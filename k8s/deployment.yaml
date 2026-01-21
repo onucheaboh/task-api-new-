@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: task-api
-          image: your-dockerhub-username/task-api:latest
+          image: onudan/task-api:latest
           ports:
             - containerPort: 8000
           readinessProbe:
