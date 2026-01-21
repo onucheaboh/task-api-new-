@@ -1,6 +1,6 @@
 from fastapi import FastAPI, HTTPException
 from typing import List
-from models import Task, TaskCreate, TaskUpdate
+from .models import Task, TaskCreate, TaskUpdate
 
 app = FastAPI(title="Task API")
 
