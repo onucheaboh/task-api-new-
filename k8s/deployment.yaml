@@ -17,3 +17,9 @@ spec:
           image: your-dockerhub-username/task-api:latest
           ports:
             - containerPort: 8000
+          readinessProbe:
+            httpGet:
+              path: /tasks
+              port: 8000
+            initialDelaySeconds: 5
+            periodSeconds: 10
