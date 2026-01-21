@@ -1,8 +1,14 @@
 # Task API
 
-Simple REST API for managing tasks.
+Simple REST API for task management with Kubernetes deployment automation.
 
-## Run locally
+## Features
+- CRUD REST API
+- Containerized with Docker
+- Kubernetes Deployment, Service, Ingress
+- CI/CD with GitHub Actions
+
+## Run Locally
 docker build -t task-api .
 docker run -p 8000:8000 task-api
 
